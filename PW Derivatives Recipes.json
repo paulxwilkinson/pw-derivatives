@@ -1,0 +1,756 @@
+{
+  "recipes" : [
+    {
+      "deleteTempSources" : true,
+      "extensionUppercase" : true,
+      "id" : "25723CFA-9A90-4260-B416-62D322063A5F",
+      "metadata" : {
+        "addKeywords" : true,
+        "author" : "Paul Wilkinson",
+        "authorPosition" : "Photographer",
+        "captionWriter" : "Paul Wilkinson",
+        "city" : "Haddenham",
+        "copyrightPrefix" : "Copyright (c) Paul Wilkinson",
+        "country" : "UK",
+        "state" : "Bucks",
+        "website" : "http:\/\/www.paulwilkinsonphotography.co.uk\/"
+      },
+      "name" : "Finals",
+      "outputs" : [
+        {
+          "destinations" : [
+            {
+              "id" : "E4CDA9A2-AC32-4B82-B6E6-92EEA02D143E",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs Fullsize"
+            }
+          ],
+          "id" : "3C51F346-2C1C-47B4-A97C-EAA33432E849",
+          "name" : "Fullsize",
+          "quality" : 10,
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "3835CA82-0814-415F-8279-C33EEC7806D4",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes Fullsize"
+            },
+            {
+              "id" : "22BD1E49-EB9A-41AC-BFC3-B3D32B5DC00E",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/HIGH RES\/{job} Heroes Fullsize"
+            }
+          ],
+          "id" : "F0B5D734-145E-4184-B7AE-4C697A288994",
+          "name" : "Fullsize Heroes",
+          "quality" : 10,
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "3297F4F9-56B0-43FC-9EB3-0869E10880BF",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Unbranded"
+            }
+          ],
+          "id" : "4F33D8B6-2AE3-457E-A6DC-A6C83A950D49",
+          "longEdge" : 2500,
+          "name" : "2500px Unbranded",
+          "quality" : 8,
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "F5F04E06-7D72-4C35-A9D1-3A0AF6D45204",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "914CE878-73E1-4EFE-BEAC-86AB4353FC5B",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/MID RES\/{job} Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "65F38BF9-14F1-4D45-8A33-F845CA3D6FF8",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/2. All Heroes By Type\/{category}\/{category} - Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "5AAD825F-9EB6-4FAF-BB6C-67E39E131739",
+              "keepNewest" : 1000,
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/1. Recent Heroes"
+            }
+          ],
+          "id" : "9A9D8B1F-3EC4-4182-A8ED-50093C016732",
+          "longEdge" : 2500,
+          "name" : "2500px Heroes",
+          "quality" : 8,
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "A7F0FD68-7D47-49FD-AE99-7B4331C61570",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Pref Unbranded"
+            }
+          ],
+          "id" : "D02CF88D-1E75-41AD-A887-EE049EBA6A8A",
+          "longEdge" : 2500,
+          "name" : "2500px Preferred",
+          "quality" : 8,
+          "when" : [
+            "jobFolder",
+            "blueLabel"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "2EBE42DC-03E9-4453-A568-6054713150A1",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 1800px Branded"
+            }
+          ],
+          "id" : "28677D97-F2C9-4836-BAD3-4D1D80731268",
+          "longEdge" : 1800,
+          "name" : "1800px Branded",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "F00B5CFE-0291-4D28-A87A-A3D87B322DF1",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes 1800px Branded"
+            },
+            {
+              "id" : "8C7928FF-A0B0-467F-B016-6D502C8425A3",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/BRANDED\/{job} Heroes 1800px Branded"
+            }
+          ],
+          "id" : "95320170-032F-4D86-B0E4-4B268485744A",
+          "longEdge" : 1800,
+          "name" : "1800px Branded Heroes",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "EB5EDE31-DF1D-48E1-A985-C4707433D147",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Pref Branded"
+            }
+          ],
+          "id" : "D8BA0DFB-181B-4F5A-9DC0-0413E86C0E50",
+          "longEdge" : 2500,
+          "name" : "2500px Preferred Branded",
+          "quality" : 8,
+          "watermarkID" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "when" : [
+            "jobFolder",
+            "blueLabel"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "0316FF8D-366F-415C-8167-2FA1BC8BAD31",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers - Fullsize"
+            },
+            {
+              "id" : "68A11A73-C0D3-462C-A0C3-E78F6C8B7724",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - Fullsize"
+            },
+            {
+              "id" : "53D6B58B-86F6-4DF4-AB83-0126FABC81AA",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - Fullsize"
+            }
+          ],
+          "id" : "08E24611-8628-49CE-B49E-5843E1276516",
+          "name" : "Keepers Fullsize",
+          "quality" : 10,
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "D454FA3E-0912-49D3-AB14-7D36825070EC",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers 2500px Unbranded"
+            },
+            {
+              "id" : "2B126186-B735-4E8E-ABD1-E7ED02778B5A",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - 2500px Unbranded"
+            },
+            {
+              "id" : "4D02A958-5B38-46C1-8779-4813AD8F7933",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - 2500px Unbranded"
+            },
+            {
+              "id" : "98221233-454E-4D1F-A3D9-73F6C6F732BB",
+              "keepNewest" : 1000,
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/15. Recent Keepers"
+            }
+          ],
+          "id" : "381E802C-C806-41E8-9300-22C28CA44227",
+          "longEdge" : 2500,
+          "name" : "Keepers 2500px",
+          "quality" : 8,
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "391376B4-180F-4E3A-ABD6-CD1C42089657",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers 1800px Branded"
+            },
+            {
+              "id" : "FE6469EB-8325-441A-8175-8A2C0AAB0FA3",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - 1800px Branded"
+            },
+            {
+              "id" : "94F7238C-ABF0-434F-9739-4F32860E4235",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - 1800px Branded"
+            }
+          ],
+          "id" : "988E2E26-2DF9-4263-82A3-DAF86DE731FC",
+          "longEdge" : 1800,
+          "name" : "Keepers 1800px Branded",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "brandFolder"
+          ]
+        }
+      ],
+      "suffixes" : [
+        {
+          "id" : "F94ED2AE-6419-4652-910A-0FAABF55C8F6",
+          "suffix" : "_K",
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "id" : "BC863947-5FD1-4DC5-9559-4BAE4A030011",
+          "suffix" : "_PW",
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        }
+      ],
+      "tempFolderName" : "TIFFs_Temp",
+      "watermarks" : [
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/new master brand device 2010\/Smoothed Signature Masked White.PNG",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 8.8,
+            "sizePercent" : 80.4
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 17.1,
+            "sizePercent" : 77.7
+          },
+          "id" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "mode" : "grid",
+          "name" : "Signature",
+          "offsetFromBottom" : 277,
+          "offsetFromBottomTall" : 262,
+          "offsetFromCentreX" : 1,
+          "opacityPercent" : 75,
+          "scalePercent" : 126,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 216
+          }
+        },
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/New Versions 2015\/PW Classic Initials 2016 White.png",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 10.2,
+            "sizePercent" : 24.6
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 16.2,
+            "sizePercent" : 24
+          },
+          "id" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "mode" : "grid",
+          "name" : "Initials",
+          "offsetFromBottom" : 324,
+          "offsetFromBottomTall" : 225,
+          "offsetFromCentreX" : 982,
+          "opacityPercent" : 75,
+          "scalePercent" : 13,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 20
+          }
+        }
+      ]
+    },
+    {
+      "deleteTempSources" : true,
+      "extensionUppercase" : true,
+      "id" : "8682855E-D73F-48E8-A1D8-E3B37804E47D",
+      "metadata" : {
+        "addKeywords" : true,
+        "author" : "Paul Wilkinson",
+        "authorPosition" : "Photographer",
+        "captionWriter" : "Paul Wilkinson",
+        "city" : "Haddenham",
+        "copyrightPrefix" : "Copyright (c) Paul Wilkinson",
+        "country" : "UK",
+        "state" : "Bucks",
+        "website" : "http:\/\/www.paulwilkinsonphotography.co.uk\/"
+      },
+      "name" : "SOOC",
+      "outputs" : [
+        {
+          "destinations" : [
+            {
+              "id" : "391376B4-180F-4E3A-ABD6-CD1C42089657",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers 1800px Branded"
+            },
+            {
+              "id" : "FE6469EB-8325-441A-8175-8A2C0AAB0FA3",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - 1800px Branded"
+            },
+            {
+              "id" : "94F7238C-ABF0-434F-9739-4F32860E4235",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - 1800px Branded"
+            }
+          ],
+          "id" : "988E2E26-2DF9-4263-82A3-DAF86DE731FC",
+          "longEdge" : 2500,
+          "name" : "SOOC",
+          "quality" : 6,
+          "watermarkID" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "when" : [
+            "brandFolder"
+          ]
+        }
+      ],
+      "suffixes" : [
+        {
+          "id" : "F94ED2AE-6419-4652-910A-0FAABF55C8F6",
+          "suffix" : "_K",
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "id" : "BC863947-5FD1-4DC5-9559-4BAE4A030011",
+          "suffix" : "_PW",
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        }
+      ],
+      "tempFolderName" : "TIFFs_Temp",
+      "watermarks" : [
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/new master brand device 2010\/Smoothed Signature Masked White.PNG",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 8.8,
+            "sizePercent" : 80.4
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 17.1,
+            "sizePercent" : 77.7
+          },
+          "id" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "mode" : "grid",
+          "name" : "Signature",
+          "offsetFromBottom" : 277,
+          "offsetFromBottomTall" : 262,
+          "offsetFromCentreX" : 1,
+          "opacityPercent" : 75,
+          "scalePercent" : 126,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 216
+          }
+        },
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/New Versions 2015\/PW Classic Initials 2016 White.png",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 10.2,
+            "sizePercent" : 24.6
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 16.2,
+            "sizePercent" : 24
+          },
+          "id" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "mode" : "grid",
+          "name" : "Initials",
+          "offsetFromBottom" : 324,
+          "offsetFromBottomTall" : 225,
+          "offsetFromCentreX" : 982,
+          "opacityPercent" : 75,
+          "scalePercent" : 13,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 20
+          }
+        }
+      ]
+    },
+    {
+      "deleteTempSources" : true,
+      "extensionUppercase" : true,
+      "id" : "367BDD0D-B28B-4441-AE3A-4FB45E594FF1",
+      "metadata" : {
+        "addKeywords" : true,
+        "author" : "Paul Wilkinson",
+        "authorPosition" : "Photographer",
+        "captionWriter" : "Paul Wilkinson",
+        "city" : "Haddenham",
+        "copyrightPrefix" : "Copyright (c) Paul Wilkinson",
+        "country" : "UK",
+        "state" : "Bucks",
+        "website" : "http:\/\/www.paulwilkinsonphotography.co.uk\/"
+      },
+      "name" : "Finals copy copy",
+      "outputs" : [
+        {
+          "destinations" : [
+            {
+              "id" : "E4CDA9A2-AC32-4B82-B6E6-92EEA02D143E",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs Fullsize"
+            }
+          ],
+          "id" : "3C51F346-2C1C-47B4-A97C-EAA33432E849",
+          "name" : "Fullsize",
+          "quality" : 10,
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "3835CA82-0814-415F-8279-C33EEC7806D4",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes Fullsize"
+            },
+            {
+              "id" : "22BD1E49-EB9A-41AC-BFC3-B3D32B5DC00E",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/HIGH RES\/{job} Heroes Fullsize"
+            }
+          ],
+          "id" : "F0B5D734-145E-4184-B7AE-4C697A288994",
+          "name" : "Fullsize Heroes",
+          "quality" : 10,
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "3297F4F9-56B0-43FC-9EB3-0869E10880BF",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Unbranded"
+            }
+          ],
+          "id" : "4F33D8B6-2AE3-457E-A6DC-A6C83A950D49",
+          "longEdge" : 2500,
+          "name" : "2500px Unbranded",
+          "quality" : 8,
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "F5F04E06-7D72-4C35-A9D1-3A0AF6D45204",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "914CE878-73E1-4EFE-BEAC-86AB4353FC5B",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/MID RES\/{job} Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "65F38BF9-14F1-4D45-8A33-F845CA3D6FF8",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/2. All Heroes By Type\/{category}\/{category} - Heroes 2500px Unbranded"
+            },
+            {
+              "id" : "5AAD825F-9EB6-4FAF-BB6C-67E39E131739",
+              "keepNewest" : 1000,
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/1. Recent Heroes"
+            }
+          ],
+          "id" : "9A9D8B1F-3EC4-4182-A8ED-50093C016732",
+          "longEdge" : 2500,
+          "name" : "2500px Heroes",
+          "quality" : 8,
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "A7F0FD68-7D47-49FD-AE99-7B4331C61570",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Pref Unbranded"
+            }
+          ],
+          "id" : "D02CF88D-1E75-41AD-A887-EE049EBA6A8A",
+          "longEdge" : 2500,
+          "name" : "2500px Preferred",
+          "quality" : 8,
+          "when" : [
+            "jobFolder",
+            "blueLabel"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "2EBE42DC-03E9-4453-A568-6054713150A1",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 1800px Branded"
+            }
+          ],
+          "id" : "28677D97-F2C9-4836-BAD3-4D1D80731268",
+          "longEdge" : 1800,
+          "name" : "1800px Branded",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "jobFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "F00B5CFE-0291-4D28-A87A-A3D87B322DF1",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - Heroes 1800px Branded"
+            },
+            {
+              "id" : "8C7928FF-A0B0-467F-B016-6D502C8425A3",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/0. All Heroes By Job\/{category}\/BRANDED\/{job} Heroes 1800px Branded"
+            }
+          ],
+          "id" : "95320170-032F-4D86-B0E4-4B268485744A",
+          "longEdge" : 1800,
+          "name" : "1800px Branded Heroes",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "EB5EDE31-DF1D-48E1-A985-C4707433D147",
+              "template" : "{jobPath}\/{job} - All JPGs\/{job} - All JPGs 2500px Pref Branded"
+            }
+          ],
+          "id" : "D8BA0DFB-181B-4F5A-9DC0-0413E86C0E50",
+          "longEdge" : 2500,
+          "name" : "2500px Preferred Branded",
+          "quality" : 8,
+          "watermarkID" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "when" : [
+            "jobFolder",
+            "blueLabel"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "0316FF8D-366F-415C-8167-2FA1BC8BAD31",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers - Fullsize"
+            },
+            {
+              "id" : "68A11A73-C0D3-462C-A0C3-E78F6C8B7724",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - Fullsize"
+            },
+            {
+              "id" : "53D6B58B-86F6-4DF4-AB83-0126FABC81AA",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - Fullsize"
+            }
+          ],
+          "id" : "08E24611-8628-49CE-B49E-5843E1276516",
+          "name" : "Keepers Fullsize",
+          "quality" : 10,
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "D454FA3E-0912-49D3-AB14-7D36825070EC",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers 2500px Unbranded"
+            },
+            {
+              "id" : "2B126186-B735-4E8E-ABD1-E7ED02778B5A",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - 2500px Unbranded"
+            },
+            {
+              "id" : "4D02A958-5B38-46C1-8779-4813AD8F7933",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - 2500px Unbranded"
+            },
+            {
+              "id" : "98221233-454E-4D1F-A3D9-73F6C6F732BB",
+              "keepNewest" : 1000,
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/15. Recent Keepers"
+            }
+          ],
+          "id" : "381E802C-C806-41E8-9300-22C28CA44227",
+          "longEdge" : 2500,
+          "name" : "Keepers 2500px",
+          "quality" : 8,
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "destinations" : [
+            {
+              "id" : "391376B4-180F-4E3A-ABD6-CD1C42089657",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/3. All Keepers\/All Keepers 1800px Branded"
+            },
+            {
+              "id" : "FE6469EB-8325-441A-8175-8A2C0AAB0FA3",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/4. Keepers By Type\/{category}\/{category} - 1800px Branded"
+            },
+            {
+              "id" : "94F7238C-ABF0-434F-9739-4F32860E4235",
+              "template" : "{dropbox}\/Portfolio Images Ready To Use\/Images\/5. Keepers By SubType\/{job}\/{job} - 1800px Branded"
+            }
+          ],
+          "id" : "988E2E26-2DF9-4263-82A3-DAF86DE731FC",
+          "longEdge" : 1800,
+          "name" : "Keepers 1800px Branded",
+          "quality" : 6,
+          "watermarkID" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "when" : [
+            "brandFolder"
+          ]
+        }
+      ],
+      "suffixes" : [
+        {
+          "id" : "F94ED2AE-6419-4652-910A-0FAABF55C8F6",
+          "suffix" : "_K",
+          "when" : [
+            "brandFolder"
+          ]
+        },
+        {
+          "id" : "BC863947-5FD1-4DC5-9559-4BAE4A030011",
+          "suffix" : "_PW",
+          "when" : [
+            "jobFolder",
+            "fiveStars"
+          ]
+        }
+      ],
+      "tempFolderName" : "TIFFs_Temp",
+      "watermarks" : [
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/new master brand device 2010\/Smoothed Signature Masked White.PNG",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 8.8,
+            "sizePercent" : 80.4
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 17.1,
+            "sizePercent" : 77.7
+          },
+          "id" : "A8AF8ECF-B53E-47E0-895D-F9ABFE0F06CA",
+          "mode" : "grid",
+          "name" : "Signature",
+          "offsetFromBottom" : 277,
+          "offsetFromBottomTall" : 262,
+          "offsetFromCentreX" : 1,
+          "opacityPercent" : 75,
+          "scalePercent" : 126,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 216
+          }
+        },
+        {
+          "file" : "{dropbox}\/Paul Wilkinson\/New Brand\/Files From Frank\/New Versions 2015\/PW Classic Initials 2016 White.png",
+          "grid" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 10.2,
+            "sizePercent" : 24.6
+          },
+          "gridPortrait" : {
+            "anchor" : "bottomCentre",
+            "marginX" : 4,
+            "marginY" : 16.2,
+            "sizePercent" : 24
+          },
+          "id" : "6B0EA52B-AD99-4332-92F6-25FBF85853A3",
+          "mode" : "grid",
+          "name" : "Initials",
+          "offsetFromBottom" : 324,
+          "offsetFromBottomTall" : 225,
+          "offsetFromCentreX" : 982,
+          "opacityPercent" : 75,
+          "scalePercent" : 13,
+          "veryWide" : {
+            "belowRatio" : 0.8,
+            "offsetFromBottomAdjust" : -150,
+            "scaleFromRatio" : 20
+          }
+        }
+      ]
+    }
+  ],
+  "version" : 1
+}

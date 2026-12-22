@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+._*
+Icon?
+
+# Dropbox
+*conflicted copy*
+*Selective Sync Conflict*
+.dropbox
+.dropbox.attr
+
+# Build output (rebuilt by "Build PW Derivatives.command")
+/App/build/
+*.log
+
+# Test images and results (client photographs: keep out of the repository)
+/Test Originals/
+/Test Output/
+/Comparison *.png
+/Logo check *.png
+
+# Old copies kept while making changes (the repository's history replaces these)
+/Before */
+*.before-*
+/pwd-app.tgz
+/PW Derivatives Recipes (before*).json
